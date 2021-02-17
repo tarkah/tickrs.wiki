@@ -3,7 +3,7 @@ The following can be specified in the [config file](https://github.com/tarkah/ti
 
 
 ```
-# Apply a custom theme
+# Monokai Theme
 theme:
   # Background is optional, otherwise it'll use your terminals background color
   #background: '#403E41'
