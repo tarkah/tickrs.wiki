@@ -4,9 +4,11 @@ The following can be specified in the [config file](https://github.com/tarkah/ti
 
 ```
 # Monokai Theme
+#
+# All colors are optional. If commented out / omitted, the color will get sourced
+# from your terminal color scheme
 theme:
-  # Background is optional, otherwise it'll use your terminals background color
-  #background: '#403E41'
+  background: '#403E41'
   gray: '#727072'
   profit: '#ADD977'
   loss: '#FA648A'
